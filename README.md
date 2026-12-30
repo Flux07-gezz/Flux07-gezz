@@ -1,4 +1,4 @@
-#Anshu Raj
+# Anshu Raj
 
 Getting there..
 
@@ -16,6 +16,19 @@ AI & Web Development enthusiast passionate about building real-world tech soluti
 ![](https://github-readme-stats.shion.dev/api?username=Flux07-gezz&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Flux07-gezz&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Flux07-gezz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## explore my work
+
+| Project | What to explore |
+|---|---|
+| Project | Description |
+| :--- | :--- |
+| [DeviceShield](https://github.com/Flux07-gezz/deviceshield) | A Dockerized claims and risk backend built with NestJS, TypeScript, PostgreSQL, and Redis featuring a 6-table relational schema, 7-state audit log, request idempotency keys, JWT/bcrypt RBAC, and `23505` race-condition handling. Reference backend prototype; not a production insurance system. |
+| [VoiceRAG](https://github.com/Flux07-gezz/voicerag-task2) | A low-latency voice-activated RAG engine using Python, async FastAPI, WebSockets, and in-memory Qdrant vector search with parent-child chunking and a 0.60 cosine-similarity guardrail. Benchmarked at **under 200ms P50 latency** across 100 test queries; latency reflects local/in-memory evaluation. |
+| [PathAI](https://github.com/Flux07-gezz/pathai) | A full-stack adaptive learning platform built with React, Node.js, Express, and MongoDB featuring JWT-secured endpoints, offline-first `localStorage` caching, an EN/HI toggle, and Gemini 2.5 Flash study-plan generation. Study plans rely on LLM output and quiz heuristics rather than clinical or accredited pedagogy. |
+| [Entity Resolution — Amazon ML Challenge](https://github.com/Flux07-gezz/entity-resolution-engine) | A multi-source record-linkage pipeline built with Python, SQL, Pandas, NumPy, and Scikit-learn using leakage-safe splits and threshold calibration. Records an entity-level **Macro F0.5 score of 0.710** on challenge data; performance on external schemas is untested. |
+| [AI Candidate Ranking Pipeline](https://github.com/Flux07-gezz/ai-candidate-ranking) | A two-phase screening and anomaly-detection engine in Python, NumPy, and Pandas combining MiniLM semantic similarity with rule-based checks. Processed **100,000+ profiles in under 5 minutes** (CPU-only) and flagged **~80 synthetic/anomalous records**; designed as a hackathon benchmark prototype. |
+
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
