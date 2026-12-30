@@ -1,5 +1,6 @@
 # 💫 About Me:
 AI & Web Development enthusiast passionate about building real-world tech solutions using Machine Learning, Full-Stack Development, and modern AI tools. Interested in climate-tech, intelligent systems, and scalable web applications. Currently exploring deep learning, geospatial technologies, and AI-powered products while continuously improving problem-solving and development skills.<br>
+
 <img width="1440" height="400" alt="383af36c2c092df488af4787fe1f82d3c5f634ca" src="https://github.com/user-attachments/assets/0e8a1d75-204e-446e-b0db-295c466eca50" />
 
 ## 🌐 Socials:
@@ -15,4 +16,5 @@ AI & Web Development enthusiast passionate about building real-world tech soluti
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+Entering 2027 with goodvibes...<br>
 [![](https://komarev.com/ghpvc/?username=Flux07-gezz&icon=0&color=0)](https://visitcount.itsvg.in)
