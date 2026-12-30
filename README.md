@@ -5,7 +5,7 @@ Getting there..
 # 💫 About Me:
 AI & Web Development enthusiast passionate about building real-world tech solutions using Machine Learning, Full-Stack Development, and modern AI tools. Interested in climate-tech, intelligent systems, and scalable web applications. Currently exploring deep learning, geospatial technologies, and AI-powered products while continuously improving problem-solving and development skills.<br>
 
-<img width="1440" height="500" alt="383af36c2c092df488af4787fe1f82d3c5f634ca" src="https://github.com/user-attachments/assets/0e8a1d75-204e-446e-b0db-295c466eca50" />
+<img width="1440" height="412" alt="383af36c2c092df488af4787fe1f82d3c5f634ca" src="https://github.com/user-attachments/assets/0e8a1d75-204e-446e-b0db-295c466eca50" />
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/anshu-raj-b03377316/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:focusanshu77@gmail.com) 
@@ -22,7 +22,6 @@ AI & Web Development enthusiast passionate about building real-world tech soluti
 | Project | What to explore |
 |---|---|
 | Project | Description |
-| :--- | :--- |
 | [DeviceShield](https://github.com/Flux07-gezz/deviceshield) | A Dockerized claims and risk backend built with NestJS, TypeScript, PostgreSQL, and Redis featuring a 6-table relational schema, 7-state audit log, request idempotency keys, JWT/bcrypt RBAC, and `23505` race-condition handling. Reference backend prototype; not a production insurance system. |
 | [VoiceRAG](https://github.com/Flux07-gezz/voicerag-task2) | A low-latency voice-activated RAG engine using Python, async FastAPI, WebSockets, and in-memory Qdrant vector search with parent-child chunking and a 0.60 cosine-similarity guardrail. Benchmarked at **under 200ms P50 latency** across 100 test queries; latency reflects local/in-memory evaluation. |
 | [PathAI](https://github.com/Flux07-gezz/pathai) | A full-stack adaptive learning platform built with React, Node.js, Express, and MongoDB featuring JWT-secured endpoints, offline-first `localStorage` caching, an EN/HI toggle, and Gemini 2.5 Flash study-plan generation. Study plans rely on LLM output and quiz heuristics rather than clinical or accredited pedagogy. |
