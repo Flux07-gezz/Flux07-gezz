@@ -17,7 +17,7 @@ AI & Web Development enthusiast passionate about building real-world tech soluti
 ![](https://streak-stats.demolab.com/?user=Flux07-gezz&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Flux07-gezz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## explore my work
+## Explore my work
 
 | Project | What to explore |
 |---|---|
